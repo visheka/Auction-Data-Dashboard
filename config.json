@@ -1,0 +1,31 @@
+{
+  "source_name": "Bidsquare Auction",
+  "start_url": "https://www.bidsquare.com/",
+  "user_agent": "AuctionDataCollector/1.0 (personal research)",
+  "respect_robots_txt": true,
+  "request_delay_seconds": 3,
+  "timeout_seconds": 20,
+  "max_pages": 5,
+  "next_page_selector": "a.next",
+
+  "selectors": {
+    "listing": "div.lot",
+    "lot_number": ".lot-number",
+    "date": {
+      "css": "time.lot-date",
+      "attr": "datetime",
+      "text_fallback": true
+    },
+    "artist": ".artist",
+    "title": ".title",
+    "estimate": ".estimate",
+    "size": ".dimensions",
+    "insured_value": ".insured-value",
+    "link": {
+      "css": "a.lot-link",
+      "attr": "href"
+    }
+  },
+
+  "sample_html": "sample_data/sample_auction_page.html"
+}

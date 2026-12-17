@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>SAMPLE DATA - fictional auction page for parser testing</title>
+</head>
+<body>
+  <h1>SAMPLE DATA - not a real auction. All names and values are fictional.</h1>
+
+  <div class="lot">
+    <span class="lot-number">101</span>
+    <time class="lot-date" datetime="2027-01-15T14:00:00">Jan 15, 2027, 2:00 PM</time>
+    <div class="artist">Sample Artist Alpha</div>
+    <div class="title">[SAMPLE] Untitled Landscape No. 1</div>
+    <div class="estimate">$1,200 - $1,800</div>
+    <div class="dimensions">24 x 36 in</div>
+    <div class="insured-value">Insured value: $2,000</div>
+    <a class="lot-link" href="https://example.com/sample/lot-101">View lot</a>
+  </div>
+
+  <div class="lot">
+    <span class="lot-number">102</span>
+    <time class="lot-date">February 3, 2027 at 10:30 AM</time>
+    <div class="artist">Sample Artist Beta</div>
+    <div class="title">[SAMPLE] Study in Blue</div>
+    <div class="estimate">$15,000 - $20,000</div>
+    <div class="dimensions">60.9 x 91.4 cm</div>
+    <div class="insured-value">$25,000</div>
+    <a class="lot-link" href="/sample/lot-102">View lot</a>
+  </div>
+
+  <div class="lot">
+    <span class="lot-number">103</span>
+    <time class="lot-date" datetime="2027-02-03T11:00:00">Feb 3, 2027, 11:00 AM</time>
+    <div class="artist">Sample Artist Beta</div>
+    <div class="title">[SAMPLE] Harbour at Dusk</div>
+    <div class="estimate">$4,500</div>
+    <div class="dimensions">18 1/2 x 24 x 1 1/2 in</div>
+    <div class="insured-value">N/A</div>
+    <a class="lot-link" href="/sample/lot-103">View lot</a>
+  </div>
+
+  <div class="lot">
+    <span class="lot-number">104</span>
+    <time class="lot-date" datetime="2027-03-10T09:00:00">Mar 10, 2027, 9:00 AM</time>
+    <div class="artist">Sample Artist Gamma</div>
+    <div class="title">[SAMPLE] Bronze Figure</div>
+    <div class="estimate">Estimate on request</div>
+    <div class="dimensions">Height 45 cm</div>
+    <div class="insured-value">$60,000</div>
+    <a class="lot-link" href="/sample/lot-104">View lot</a>
+  </div>
+
+  <div class="lot">
+    <span class="lot-number">105</span>
+    <time class="lot-date">Date to be announced</time>
+    <div class="artist">Sample Artist Delta</div>
+    <div class="title">[SAMPLE] Ink Drawing</div>
+    <div class="estimate">€800 - €1,200</div>
+    <div class="dimensions">30 x 40 cm</div>
+    <div class="insured-value"></div>
+    <a class="lot-link" href="/sample/lot-105">View lot</a>
+  </div>
+
+  <div class="lot">
+    <span class="lot-number">106</span>
+    <time class="lot-date" datetime="2027-03-10T15:30:00">Mar 10, 2027, 3:30 PM</time>
+    <div class="artist">Sample Artist Alpha</div>
+    <div class="title">[SAMPLE] Large Abstract</div>
+    <div class="estimate">$80,000 - $120,000</div>
+    <div class="dimensions">72 x 96 in</div>
+    <div class="insured-value">$150,000</div>
+    <a class="lot-link" href="/sample/lot-106">View lot</a>
+  </div>
+
+  <div class="lot">
+    <span class="lot-number">107</span>
+    <time class="lot-date" datetime="2027-04-02T13:00:00">Apr 2, 2027, 1:00 PM</time>
+    <div class="artist"></div>
+    <div class="title">[SAMPLE] Unattributed Oil Sketch</div>
+    <div class="estimate">£300 - £500</div>
+    <div class="dimensions">12 x 16 in</div>
+    <div class="insured-value">£600</div>
+    <a class="lot-link" href="/sample/lot-107">View lot</a>
+  </div>
+
+  <!-- Deliberate duplicate of lot 101 (same link) to demonstrate de-duplication -->
+  <div class="lot">
+    <span class="lot-number">101</span>
+    <time class="lot-date" datetime="2027-01-15T14:00:00">Jan 15, 2027, 2:00 PM</time>
+    <div class="artist">Sample Artist Alpha</div>
+    <div class="title">[SAMPLE] Untitled Landscape No. 1</div>
+    <div class="estimate">$1,200 - $1,800</div>
+    <div class="dimensions">24 x 36 in</div>
+    <div class="insured-value">Insured value: $2,000</div>
+    <a class="lot-link" href="https://example.com/sample/lot-101">View lot</a>
+  </div>
+
+  <a class="next" href="/sample/page-2">Next</a>
+</body>
+</html>
